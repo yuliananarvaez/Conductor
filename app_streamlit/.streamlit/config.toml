@@ -1,0 +1,20 @@
+[theme]
+base = "dark"
+primaryColor = "#5CC8FF"
+backgroundColor = "#131A24"
+secondaryBackgroundColor = "#1B2431"
+textColor = "#E6ECF3"
+borderColor = "#2A3546"
+baseRadius = "10px"
+font = "Barlow:https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&display=swap"
+headingFont = "Barlow Condensed:https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#0F151E"
+secondaryBackgroundColor = "#1B2431"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 200
